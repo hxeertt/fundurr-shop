@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUNDURR SHOP</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:radial-gradient(circle at top,#1b1b2f,#0d0d0d);
+color:white;
+min-height:100vh;
+}
+
+header{
+text-align:center;
+padding:25px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+header h1{
+color:#ffd700;
+font-size:34px;
+}
+
+header p{
+opacity:0.8;
+margin-top:5px;
+}
+
+.tabs{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+padding:15px;
+}
+
+.tab{
+padding:10px 15px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:linear-gradient(45deg,#ffb300,#ffd700);
+font-weight:bold;
+transition:0.3s;
+}
+
+.tab.active{
+box-shadow:0 0 15px #ffd700;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:15px;
+}
+
+.section{
+display:none;
+animation:fade .3s ease;
+}
+
+.section.active{
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(10px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:18px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.1);
+text-align:center;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px rgba(255,215,0,0.3);
+}
+
+.title{
+font-size:18px;
+font-weight:bold;
+margin-bottom:6px;
+}
+
+.price{
+color:#00ff88;
+font-size:18px;
+}
+
+.old{
+text-decoration:line-through;
+color:#999;
+font-size:12px;
+}
+
+.btn{
+display:block;
+text-align:center;
+margin:25px auto;
+padding:15px;
+max-width:320px;
+background:linear-gradient(45deg,#00c853,#00e676);
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FUNDURR</h1>
+<p>Дешёвый и безопасный донат</p>
+</header>
+
+<div class="tabs">
+<button class="tab active" onclick="show('brawl',this)">Brawl Stars</button>
+<button class="tab" onclick="show('clash',this)">Clash Royale</button>
+</div>
+
+<div class="container">
+
+<!-- BRAWL STARS -->
+<div id="brawl" class="section active">
+
+<div class="grid">
+
+<a class="card" href="https://t.me/FTournamentsBot?start=brawl_pass">
+<div class="title">Brawl Pass</div>
+<div class="price">750₽ <span class="old">860₽</span></div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=brawl_pass_plus">
+<div class="title">Brawl Pass Plus</div>
+<div class="price">1050₽ <span class="old">1300₽</span></div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=pro_pass">
+<div class="title">Pro Pass</div>
+<div class="price">2050₽ <span class="old">2400₽</span></div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=bp_upgrade">
+<div class="title">Pass Upgrade</div>
+<div class="price">525₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_30">
+<div class="title">30 Gems</div>
+<div class="price">200₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_80">
+<div class="title">80 Gems</div>
+<div class="price">430₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_170">
+<div class="title">170 Gems</div>
+<div class="price">820₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_360">
+<div class="title">360 Gems</div>
+<div class="price">1600₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_950">
+<div class="title">950 Gems</div>
+<div class="price">3950₽</div>
+</a>
+
+</div>
+</div>
+
+<!-- CLASH ROYALE -->
+<div id="clash" class="section">
+
+<div class="grid">
+
+<a class="card" href="https://t.me/FTournamentsBot?start=pass_royale">
+<div class="title">Pass Royale</div>
+<div class="price">899₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_80_cr">
+<div class="title">80 Gems</div>
+<div class="price">90₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_500">
+<div class="title">500 Gems</div>
+<div class="price">400₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_1200">
+<div class="title">1200 Gems</div>
+<div class="price">750₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_2400">
+<div class="title">2400 Gems</div>
+<div class="price">1450₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_6500">
+<div class="title">6500 Gems</div>
+<div class="price">3750₽</div>
+</a>
+
+<a class="card" href="https://t.me/FTournamentsBot?start=gems_14000">
+<div class="title">14000 Gems</div>
+<div class="price">7450₽</div>
+</a>
+
+</div>
+</div>
+
+<a class="btn" href="https://t.me/FTournamentsBot" target="_blank">
+🚀 ОФОРМИТЬ ЗАКАЗ
+</a>
+
+</div>
+
+<script>
+function show(id,btn){
+
+document.querySelectorAll('.section')
+.forEach(e=>e.classList.remove('active'));
+
+document.getElementById(id).classList.add('active');
+
+document.querySelectorAll('.tab')
+.forEach(e=>e.classList.remove('active'));
+
+btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
